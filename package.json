@@ -1,39 +1,35 @@
 {
-  "name": "langsphere-ai",
-  "private": true,
-  "version": "0.0.0",
+  "name": "lekhan-automation",
+  "version": "1.0.0",
+  "description": "Selenium E2E Automation Framework",
+  "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "backend": "cd backend-ts && npm run dev",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview",
-    "test:phase7": "cd automation && npm run test:phase7"
+    "test": "mocha --config mocha.config.js",
+    "test:dev": "cross-env NODE_ENV=dev npm run test",
+    "test:prod": "cross-env NODE_ENV=prod npm run test",
+    "test:phase7": "node orchestration/test_generator.js",
+    "clean": "rm -rf reports/* logs/* screenshots/*"
   },
+  "keywords": [
+    "selenium",
+    "mocha",
+    "chai",
+    "e2e",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
   "dependencies": {
-    "autoprefixer": "^10.4.23",
-    "axios": "^1.13.2",
-    "canvas-confetti": "^1.9.4",
-    "framer-motion": "^12.29.0",
-    "lucide-react": "^0.563.0",
-    "postcss": "^8.5.6",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "react-router-dom": "^7.13.0",
-    "tailwindcss": "^4.1.18"
-  },
-  "devDependencies": {
-    "@eslint/js": "^9.39.1",
-    "@tailwindcss/postcss": "^4.1.18",
-    "@tailwindcss/vite": "^4.1.18",
-    "@types/react": "^19.2.5",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^5.1.1",
-    "eslint": "^9.39.1",
-    "eslint-plugin-react-hooks": "^7.0.1",
-    "eslint-plugin-react-refresh": "^0.4.24",
-    "globals": "^16.5.0",
-    "vite": "^7.2.4"
+    "chai": "^5.1.1",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "mocha": "^10.7.3",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^4.3.0",
+    "mochawesome-report-generator": "^6.2.0",
+    "selenium-webdriver": "^4.23.0",
+    "winston": "^3.14.2"
   }
 }
