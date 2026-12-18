@@ -1,4 +1,4 @@
-# Lekhan AI - E2E Automation Framework
+# Learning AI - E2E Automation Framework
 
 This is a production-ready Selenium E2E Automation Framework built with Node.js, Mocha, and Chai.
 
